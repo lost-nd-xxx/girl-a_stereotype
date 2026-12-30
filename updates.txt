@@ -15,7 +15,7 @@ file,ghost/master/replace_after.txt95b8274a12e6bef041a72a6b0ee59c9csize=187da
 file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2012-12-21T00:00:00
 file,ghost/master/satori_conf.txt93661c514b5be0b05af89a0cbed0ac6bsize=401date=2012-12-21T00:00:00
 file,install.txt4d5ca3b5d7a443c4b5048b5c76ec461asize=85date=2012-12-21T00:00:00
-file,readme.txt5dc0a5c5f2142e66f738d855cb632cd1size=992date=2012-12-21T00:00:00
+file,readme.txt54b9be9f763e89a2e06f83b197c9f73dsize=1135date=2012-12-21T00:00:00
 file,shell/master/descript.txt0055da5d6596ae334deacf3033d17d9csize=555date=2012-12-21T00:00:00
 file,shell/master/p-emo201.pngc05d64d3f84a0fbd756d1f366d28a2bbsize=5476date=2012-12-21T00:00:00
 file,shell/master/p-emo202.png3a55c04144886877b78707ae81fc41aasize=9046date=2012-12-21T00:00:00
