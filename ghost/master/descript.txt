@@ -1,14 +1,15 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
 
-name,­—A_‚ ‚éˆê“ú
+name,å°‘å¥³A_ã‚ã‚‹ä¸€æ—¥
 craftman,lost_nd_xxx
-craftmanw,‚ë‚·‚¦‚ñ
+craftmanw,ã‚ã™ãˆã‚“
 craftmanurl,https://lnx.flop.jp/
-sakura.name,‚Ç‚±‚É‚Å‚à‚¢‚é­—
-kero.name,ƒXƒeƒŒƒIƒ^ƒCƒv
+sakura.name,ã©ã“ã«ã§ã‚‚ã„ã‚‹å°‘å¥³
+kero.name,ã‚¹ãƒ†ãƒ¬ã‚ªã‚¿ã‚¤ãƒ—
 
 shiori,satori.dll
 icon,megane.ico
 
 homeurl,https://lnx.flop.jp/ukgk/ghost/girl-a_stereotype/
+readme.charset,UTF-8

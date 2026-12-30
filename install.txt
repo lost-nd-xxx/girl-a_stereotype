@@ -1,5 +1,5 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
 
-name,­—A_‚ ‚éˆê“ú
+name,å°‘å¥³A_ã‚ã‚‹ä¸€æ—¥
 directory,girl-a_stereotype

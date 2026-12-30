@@ -1,4 +1,4 @@
-charset,Shift_JIS
+charset,UTF-8
 
 descript
 {
@@ -7,10 +7,10 @@ descript
 
 surface0-9,11-13
 {
-	//‚Æ‚è‚ ‚¦‚¸ƒx[ƒX‚ğ’u‚­
+	//ã¨ã‚Šã‚ãˆãšãƒ™ãƒ¼ã‚¹ã‚’ç½®ã
 	element0,base,p_base.png,0,0
 	
-	//‰E˜r“–‚½‚è”»’è
+	//å³è…•å½“ãŸã‚Šåˆ¤å®š
 	collisionex0,rightArm,polygon,106,195,82,274,14,336,15,381,75,355,114,305,132,229
 	collisionex1,glasses,ellipse,133,110,172,141
 	collisionex2,glasses,ellipse,184,119,219,151
@@ -20,72 +20,72 @@ surface0-9,11-13
 }
 surface10
 {
-	//‹•–³
+	//è™šç„¡
 	element0,base,surface10.png,0,0
 }
 surface.append12
 {
-	//–jõ
+	//é ¬æŸ“
 	element1,overlay,p-emo212.png,0,0
 }
 surface.append13
 {
-	//—Ü
+	//æ¶™
 	element1,overlay,p-emo213.png,0,0
 }
 
 surface.append0-9,11-13
 {
-	//ƒƒKƒl‚Ì‰º‚É–jõE—Ü‚ğ“ü‚ê‚é‚½‚ß‚Ì‘[’u
+	//ãƒ¡ã‚¬ãƒã®ä¸‹ã«é ¬æŸ“ãƒ»æ¶™ã‚’å…¥ã‚Œã‚‹ãŸã‚ã®æªç½®
 	element2,overlay,p_megane.png,0,0
 }
 surface.append1
 {
-	//‹C‚Ã‚«
+	//æ°—ã¥ã
 	element3,overlay,p-emo201.png,0,0
 }
 surface.append2
 {
-	//‚¤‚«‚¤‚«
+	//ã†ãã†ã
 	element3,overlay,p-emo202.png,0,0
 }
 surface.append3
 {
-	//¢‚è
+	//å›°ã‚Š
 	element3,overlay,p-emo203.png,0,0
 }
 surface.append4
 {
-	//‚ ‚¹‚ ‚¹
+	//ã‚ã›ã‚ã›
 	element3,overlay,p-emo204.png,0,0
 }
 surface.append5
 {
-	//ƒLƒ‰ƒLƒ‰
+	//ã‚­ãƒ©ã‚­ãƒ©
 	element3,overlay,p-emo205.png,0,0
 }
 surface.append6
 {
-	//‚Ç‚ñ‚æ‚è
+	//ã©ã‚“ã‚ˆã‚Š
 	element3,overlay,p-emo206.png,0,0
 }
 surface.append7
 {
-	//‚¢‚ç‚Á
+	//ã„ã‚‰ã£
 	element3,overlay,p-emo207.png,0,0
 }
 surface.append8
 {
-	//Š¾‘å
+	//æ±—å¤§
 	element3,overlay,p-emo208.png,0,0
 }
 surface.append9
 {
-	//ƒn[ƒg
+	//ãƒãƒ¼ãƒˆ
 	element3,overlay,p-emo209.png,0,0
 }
 surface.append11
 {
-	//ƒƒCƒƒC
+	//ãƒ¯ã‚¤ãƒ¯ã‚¤
 	element3,overlay,p-emo211.png,0,0
 }

@@ -1,362 +1,362 @@
 
-”ŒÄ‚Ño‚µó‚¯•”•ª
-—pagination
-ipagination_Initializejipagination_Displayj
+ï¼ƒå‘¼ã³å‡ºã—å—ã‘éƒ¨åˆ†
+ï¼ pagination
+ï¼ˆpagination_Initializeï¼‰ï¼ˆpagination_Displayï¼‰
 
-”ƒŠƒXƒg‰Šú’lİ’è•”•ª
-—pagination_Initialize
-inop,
-iset,LastPage,
-iItemNumj/ipagination_ItemPerPagej
+ï¼ƒãƒªã‚¹ãƒˆåˆæœŸå€¤è¨­å®šéƒ¨åˆ†
+ï¼ pagination_Initialize
+ï¼ˆnop,
+ï¼ˆset,LastPage,
+ï¼ˆItemNumï¼‰/ï¼ˆpagination_ItemPerPageï¼‰
 +
-(iItemNumj%ipagination_ItemPerPagej>0)
-j
-iset,CurrentPage,1j
-j
+(ï¼ˆItemNumï¼‰%ï¼ˆpagination_ItemPerPageï¼‰>0)
+ï¼‰
+ï¼ˆset,CurrentPage,1ï¼‰
+ï¼‰
 
-”ƒŠƒXƒg•\¦•”•ª
-–pagination_Display
-\0\_q\b[2]\*\f[align,center]ipagination_TalkOfIndexHeadj
-\f[align,center]iwhenAiLastPagej==1A[iCurrentPagejƒÓ/iLastPagej]A\q[@ƒ@,OnTurnOver,-1]@[iCurrentPagejƒÓ/iLastPagej]@\q[@„@,OnTurnOver,1]j
-\f[align,left]iƒŠƒXƒgtimesj\_l[0,0]\n[icalc,icalc,iƒoƒ‹[ƒ“Å‘ås”2j-1j*100j]\![*]\q[–ß‚é@@@@@,ƒƒjƒ…[]@\![*]\q[•Â‚¶‚é@@@@,script:\e]\_q
+ï¼ƒãƒªã‚¹ãƒˆè¡¨ç¤ºéƒ¨åˆ†
+ï¼Špagination_Display
+\0\_q\b[2]\*\f[align,center]ï¼ˆpagination_TalkOfIndexHeadï¼‰
+\f[align,center]ï¼ˆwhenã€ï¼ˆLastPageï¼‰==1ã€[ï¼ˆCurrentPageï¼‰Ï†/ï¼ˆLastPageï¼‰]ã€\q[ã€€ï¼œã€€,OnTurnOver,-1]ã€€[ï¼ˆCurrentPageï¼‰Ï†/ï¼ˆLastPageï¼‰]ã€€\q[ã€€ï¼ã€€,OnTurnOver,1]ï¼‰
+\f[align,left]ï¼ˆãƒªã‚¹ãƒˆtimesï¼‰\_l[0,0]\n[ï¼ˆcalc,ï¼ˆcalc,ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§è¡Œæ•°2ï¼‰-1ï¼‰*100ï¼‰]\![*]\q[æˆ»ã‚‹ã€€ã€€ã€€ã€€ã€€,ãƒ¡ãƒ‹ãƒ¥ãƒ¼]ã€€\![*]\q[é–‰ã˜ã‚‹ã€€ã€€ã€€ã€€,script:\e]\_q
 
-—ƒŠƒXƒgtimes	iƒoƒ‹[ƒ“Å‘å•¶š”2j>=24
-itimes,icalc,ipagination_ItemPerPagej/2j,ipagination_ItemPerPagej*(iCurrentPagej-1),iwhen,iItemNumj>iC0j,icall,pagination_IsRead,iC0j,\nj,\njj\_l[0,0]\n\niƒŠƒXƒg‹ó”’’²®jitimesAicalc,ipagination_ItemPerPagej/2jAicalc,ipagination_ItemPerPagej*icalc,iCurrentPagej-1j+ipagination_ItemPerPagej/2jAiwhenCiItemNumj>iC0jCicallCpagination_IsReadCiC0jC\niƒŠƒXƒg‹ó”’’²®jjjj
+ï¼ ãƒªã‚¹ãƒˆtimes	ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§æ–‡å­—æ•°2ï¼‰>=24
+ï¼ˆtimes,ï¼ˆcalc,ï¼ˆpagination_ItemPerPageï¼‰/2ï¼‰,ï¼ˆpagination_ItemPerPageï¼‰*(ï¼ˆCurrentPageï¼‰-1),ï¼ˆwhen,ï¼ˆItemNumï¼‰>ï¼ˆC0ï¼‰,ï¼ˆcall,pagination_IsRead,ï¼ˆC0ï¼‰,\nï¼‰,\nï¼‰ï¼‰\_l[0,0]\n\nï¼ˆãƒªã‚¹ãƒˆç©ºç™½èª¿æ•´ï¼‰ï¼ˆtimesã€ï¼ˆcalc,ï¼ˆpagination_ItemPerPageï¼‰/2ï¼‰ã€ï¼ˆcalc,ï¼ˆpagination_ItemPerPageï¼‰*ï¼ˆcalc,ï¼ˆCurrentPageï¼‰-1ï¼‰+ï¼ˆpagination_ItemPerPageï¼‰/2ï¼‰ã€ï¼ˆwhenï¼Œï¼ˆItemNumï¼‰>ï¼ˆC0ï¼‰ï¼Œï¼ˆcallï¼Œpagination_IsReadï¼Œï¼ˆC0ï¼‰ï¼Œ\nï¼ˆãƒªã‚¹ãƒˆç©ºç™½èª¿æ•´ï¼‰ï¼‰ï¼‰ï¼‰
 
-—ƒŠƒXƒgtimes	iƒoƒ‹[ƒ“Å‘å•¶š”2j<24
-itimes,ipagination_ItemPerPagej,ipagination_ItemPerPagej*(iCurrentPagej-1),iwhen,iItemNumj>iC0j,icall,pagination_IsRead,iC0j,\nj,\njj
+ï¼ ãƒªã‚¹ãƒˆtimes	ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§æ–‡å­—æ•°2ï¼‰<24
+ï¼ˆtimes,ï¼ˆpagination_ItemPerPageï¼‰,ï¼ˆpagination_ItemPerPageï¼‰*(ï¼ˆCurrentPageï¼‰-1),ï¼ˆwhen,ï¼ˆItemNumï¼‰>ï¼ˆC0ï¼‰,ï¼ˆcall,pagination_IsRead,ï¼ˆC0ï¼‰,\nï¼‰,\nï¼‰ï¼‰
 
-”ƒy[ƒW‚ß‚­‚èˆ—
-–OnTurnOver
-iset,_x,iCurrentPagej+iR0j
-jiwhen,i_xj>iLastPagej
-,iset,CurrentPage,i_xj%iLastPagejj
-,iwhen,i_xj<1
-,iset,CurrentPage,iLastPagej+i_xj%iLastPagejj
-,iset,CurrentPage,i_xjj
-j
-jiset,_x,jipagination_Displayj
+ï¼ƒãƒšãƒ¼ã‚¸ã‚ãã‚Šå‡¦ç†
+ï¼ŠOnTurnOver
+ï¼ˆset,_x,ï¼ˆCurrentPageï¼‰+ï¼ˆR0ï¼‰
+ï¼‰ï¼ˆwhen,ï¼ˆ_xï¼‰>ï¼ˆLastPageï¼‰
+,ï¼ˆset,CurrentPage,ï¼ˆ_xï¼‰%ï¼ˆLastPageï¼‰ï¼‰
+,ï¼ˆwhen,ï¼ˆ_xï¼‰<1
+,ï¼ˆset,CurrentPage,ï¼ˆLastPageï¼‰+ï¼ˆ_xï¼‰%ï¼ˆLastPageï¼‰ï¼‰
+,ï¼ˆset,CurrentPage,ï¼ˆ_xï¼‰ï¼‰
+ï¼‰
+ï¼‰ï¼ˆset,_x,ï¼‰ï¼ˆpagination_Displayï¼‰
 
-”•Ï”íœ
-”ƒS[ƒXƒg‚ÌI—¹‚É‚±‚ê‚ğŒÄ‚Ô‚ÆƒZ[ƒuƒf[ƒ^‚ğ‰˜‚µ‚Ü‚¹‚ñ
-”‚Ü‚½ˆÚA‚Ì‚Æ‚«‚É‚±‚±‚É‚ ‚é•Ï”–¼‚ª‰½‚©‚Æ”í‚Á‚Ä‚¢‚È‚¢‚©’ˆÓ‚µ‚Ä‰º‚³‚¢
-–pagination_EraseVar
-ItemNum	
-LastPage	
-ItemList	
-CurrentPage	
-_nav	
-_c	
-Œ»İ“Ç‚ñ‚Å‚¢‚éƒGƒsƒ\[ƒh‚Ì”Ô†	
+ï¼ƒå¤‰æ•°å‰Šé™¤
+ï¼ƒã‚´ãƒ¼ã‚¹ãƒˆã®çµ‚äº†æ™‚ã«ã“ã‚Œã‚’å‘¼ã¶ã¨ã‚»ãƒ¼ãƒ–ãƒ‡ãƒ¼ã‚¿ã‚’æ±šã—ã¾ã›ã‚“
+ï¼ƒã¾ãŸç§»æ¤ã®ã¨ãã«ã“ã“ã«ã‚ã‚‹å¤‰æ•°åãŒä½•ã‹ã¨è¢«ã£ã¦ã„ãªã„ã‹æ³¨æ„ã—ã¦ä¸‹ã•ã„
+ï¼Špagination_EraseVar
+ï¼„ItemNum	
+ï¼„LastPage	
+ï¼„ItemList	
+ï¼„CurrentPage	
+ï¼„_nav	
+ï¼„_c	
+ï¼„ç¾åœ¨èª­ã‚“ã§ã„ã‚‹ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã®ç•ªå·	
 
-”İ’è•”•ª
-—pagination_Sepalator
-iƒoƒCƒg’l,1j
-—pagination_ItemPerPage	iƒoƒ‹[ƒ“Å‘å•¶š”2j>=24
-icalc,icalc,iƒoƒ‹[ƒ“Å‘ås”2j-4j*2j
-—pagination_ItemPerPage	iƒoƒ‹[ƒ“Å‘å•¶š”2j<24
-icalc,iƒoƒ‹[ƒ“Å‘ås”2j-4j
-—pagination_TalkOfIndexHead
-- –²‚Ì’f•Ğ -
-—ItemNum
+ï¼ƒè¨­å®šéƒ¨åˆ†
+ï¼ pagination_Sepalator
+ï¼ˆãƒã‚¤ãƒˆå€¤,1ï¼‰
+ï¼ pagination_ItemPerPage	ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§æ–‡å­—æ•°2ï¼‰>=24
+ï¼ˆcalc,ï¼ˆcalc,ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§è¡Œæ•°2ï¼‰-4ï¼‰*2ï¼‰
+ï¼ pagination_ItemPerPage	ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§æ–‡å­—æ•°2ï¼‰<24
+ï¼ˆcalc,ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§è¡Œæ•°2ï¼‰-4ï¼‰
+ï¼ pagination_TalkOfIndexHead
+- å¤¢ã®æ–­ç‰‡ -
+ï¼ ItemNum
 139
 
-—pagination_IsRead
-iwhenAi•Ï”uŠù“ÇitliA0jjv‚Ì‘¶İj==1A\![*]\__q[OnItemDisplay_Pagination,iA0j][ itliA0jj ]\__qiA1jA\f[strike,1]\f[color,gray]\![*][ itliA0jj ]\f[default]iA1jj
+ï¼ pagination_IsRead
+ï¼ˆwhenã€ï¼ˆå¤‰æ•°ã€Œæ—¢èª­ï¼ˆtlï¼ˆA0ï¼‰ï¼‰ã€ã®å­˜åœ¨ï¼‰==1ã€\![*]\__q[OnItemDisplay_Pagination,ï¼ˆA0ï¼‰][ ï¼ˆtlï¼ˆA0ï¼‰ï¼‰ ]\__qï¼ˆA1ï¼‰ã€\f[strike,1]\f[color,gray]\![*][ ï¼ˆtlï¼ˆA0ï¼‰ï¼‰ ]\f[default]ï¼ˆA1ï¼‰ï¼‰
 
-—OnItemDisplay_Pagination
-iset,Œ»İ“Ç‚ñ‚Å‚¢‚éƒGƒsƒ\[ƒh‚Ì”Ô†,icalc,ierase,iR0j,tlj+1jj\*\_q\n[icalc,icalc,iƒoƒ‹[ƒ“Å‘ås”0j-2j*100j]--------\nicall,pagination_Search_Back,iR0jj@\__q[Onpagination_DisplayReturn][ˆê——]\__q@icall,pagination_Search_Next,iR0jj@\__q[script:\e][•Â]\__q\_l[0,0]\_qiitliR0jjj
+ï¼ OnItemDisplay_Pagination
+ï¼ˆset,ç¾åœ¨èª­ã‚“ã§ã„ã‚‹ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã®ç•ªå·,ï¼ˆcalc,ï¼ˆerase,ï¼ˆR0ï¼‰,tlï¼‰+1ï¼‰ï¼‰\*\_q\n[ï¼ˆcalc,ï¼ˆcalc,ï¼ˆãƒãƒ«ãƒ¼ãƒ³æœ€å¤§è¡Œæ•°0ï¼‰-2ï¼‰*100ï¼‰]--------\nï¼ˆcall,pagination_Search_Back,ï¼ˆR0ï¼‰ï¼‰ã€€\__q[Onpagination_DisplayReturn][ä¸€è¦§]\__qã€€ï¼ˆcall,pagination_Search_Next,ï¼ˆR0ï¼‰ï¼‰ã€€\__q[script:\e][é–‰]\__q\_l[0,0]\_qï¼ˆï¼ˆtlï¼ˆR0ï¼‰ï¼‰ï¼‰
 
-—Onpagination_DisplayReturn
-inop,iset,CurrentPage,icalc,iŒ»İ“Ç‚ñ‚Å‚¢‚éƒGƒsƒ\[ƒh‚Ì”Ô†j/ipagination_ItemPerPagej+(iŒ»İ“Ç‚ñ‚Å‚¢‚éƒGƒsƒ\[ƒh‚Ì”Ô†j%ipagination_ItemPerPagej>0)jjjipagination_Displayj
+ï¼ Onpagination_DisplayReturn
+ï¼ˆnop,ï¼ˆset,CurrentPage,ï¼ˆcalc,ï¼ˆç¾åœ¨èª­ã‚“ã§ã„ã‚‹ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã®ç•ªå·ï¼‰/ï¼ˆpagination_ItemPerPageï¼‰+(ï¼ˆç¾åœ¨èª­ã‚“ã§ã„ã‚‹ã‚¨ãƒ”ã‚½ãƒ¼ãƒ‰ã®ç•ªå·ï¼‰%ï¼ˆpagination_ItemPerPageï¼‰>0)ï¼‰ï¼‰ï¼‰ï¼ˆpagination_Displayï¼‰
 
-—pagination_Search_Back
-iset,_nav,jiset,_c,iA0jjiwhileAi•Ï”u_navv‚Ì‘¶İj==0Aicall,pagination_Search_Body_BackjjiwhenAicompareAi_navjA0j==1A\f[strike,1]\f[color,gray][ƒ‘O]\f[default]Ai_navjj
+ï¼ pagination_Search_Back
+ï¼ˆset,_nav,ï¼‰ï¼ˆset,_c,ï¼ˆA0ï¼‰ï¼‰ï¼ˆwhileã€ï¼ˆå¤‰æ•°ã€Œ_navã€ã®å­˜åœ¨ï¼‰==0ã€ï¼ˆcall,pagination_Search_Body_Backï¼‰ï¼‰ï¼ˆwhenã€ï¼ˆcompareã€ï¼ˆ_navï¼‰ã€0ï¼‰==1ã€\f[strike,1]\f[color,gray][ï¼œå‰]\f[default]ã€ï¼ˆ_navï¼‰ï¼‰
 
-—pagination_Search_Next
-iset,_nav,jiset,_c,iA0jjiwhileAi•Ï”u_navv‚Ì‘¶İj==0Aicall,pagination_Search_Body_NextjjiwhenAicompareAi_navjA0j==1A\f[strike,1]\f[color,gray][ŸƒÓ„]\f[default]Ai_navjj
+ï¼ pagination_Search_Next
+ï¼ˆset,_nav,ï¼‰ï¼ˆset,_c,ï¼ˆA0ï¼‰ï¼‰ï¼ˆwhileã€ï¼ˆå¤‰æ•°ã€Œ_navã€ã®å­˜åœ¨ï¼‰==0ã€ï¼ˆcall,pagination_Search_Body_Nextï¼‰ï¼‰ï¼ˆwhenã€ï¼ˆcompareã€ï¼ˆ_navï¼‰ã€0ï¼‰==1ã€\f[strike,1]\f[color,gray][æ¬¡Ï†ï¼]\f[default]ã€ï¼ˆ_navï¼‰ï¼‰
 
-—pagination_Search_Body_Back
-iset,_c,icalc,i_cj-1jjiwhenAi_cj<0AisetA_navA0jAiwhenAi•Ï”uŠù“Çitli_cjjv‚Ì‘¶İj==1AisetA_navA\__q[OnItemDisplay_Pagination,i_cj][ƒ‘O]\__qjjj
+ï¼ pagination_Search_Body_Back
+ï¼ˆset,_c,ï¼ˆcalc,ï¼ˆ_cï¼‰-1ï¼‰ï¼‰ï¼ˆwhenã€ï¼ˆ_cï¼‰<0ã€ï¼ˆsetã€_navã€0ï¼‰ã€ï¼ˆwhenã€ï¼ˆå¤‰æ•°ã€Œæ—¢èª­ï¼ˆtlï¼ˆ_cï¼‰ï¼‰ã€ã®å­˜åœ¨ï¼‰==1ã€ï¼ˆsetã€_navã€\__q[OnItemDisplay_Pagination,ï¼ˆ_cï¼‰][ï¼œå‰]\__qï¼‰ï¼‰ï¼‰
 
-—pagination_Search_Body_Next
-iset,_c,icalc,i_cj+1jjiwhenAi_cj>138AisetA_navA0jAiwhenAi•Ï”uŠù“Çitli_cjjv‚Ì‘¶İj==1AisetA_navA\__q[OnItemDisplay_Pagination,i_cj][ŸƒÓ„]\__qjjj
+ï¼ pagination_Search_Body_Next
+ï¼ˆset,_c,ï¼ˆcalc,ï¼ˆ_cï¼‰+1ï¼‰ï¼‰ï¼ˆwhenã€ï¼ˆ_cï¼‰>138ã€ï¼ˆsetã€_navã€0ï¼‰ã€ï¼ˆwhenã€ï¼ˆå¤‰æ•°ã€Œæ—¢èª­ï¼ˆtlï¼ˆ_cï¼‰ï¼‰ã€ã®å­˜åœ¨ï¼‰==1ã€ï¼ˆsetã€_navã€\__q[OnItemDisplay_Pagination,ï¼ˆ_cï¼‰][æ¬¡Ï†ï¼]\__qï¼‰ï¼‰ï¼‰
 
-—tl0
+ï¼ tl0
 09:01
-—tl1
+ï¼ tl1
 09:11
-—tl2
+ï¼ tl2
 09:27
-—tl3
+ï¼ tl3
 09:32
-—tl4
+ï¼ tl4
 09:45
-—tl5
+ï¼ tl5
 10:05
-—tl6
+ï¼ tl6
 10:38
-—tl7
+ï¼ tl7
 10:47
-—tl8
+ï¼ tl8
 10:56
-—tl9
+ï¼ tl9
 11:12
-—tl10
+ï¼ tl10
 11:13
-—tl11
+ï¼ tl11
 11:17
-—tl12
+ï¼ tl12
 11:37
-—tl13
+ï¼ tl13
 11:48
-—tl14
+ï¼ tl14
 12:00
-—tl15
+ï¼ tl15
 12:02
-—tl16
+ï¼ tl16
 12:05
-—tl17
+ï¼ tl17
 12:06
-—tl18
+ï¼ tl18
 12:11
-—tl19
+ï¼ tl19
 12:13
-—tl20
+ï¼ tl20
 12:15
-—tl21
+ï¼ tl21
 12:16
-—tl22
+ï¼ tl22
 12:17
-—tl23
+ï¼ tl23
 12:19
-—tl24
+ï¼ tl24
 12:20
-—tl25
+ï¼ tl25
 12:22
-—tl26
+ï¼ tl26
 12:25
-—tl27
+ï¼ tl27
 12:31
-—tl28
+ï¼ tl28
 12:34
-—tl29
+ï¼ tl29
 12:39
-—tl30
+ï¼ tl30
 12:42
-—tl31
+ï¼ tl31
 12:50
-—tl32
+ï¼ tl32
 12:53
-—tl33
+ï¼ tl33
 13:00
-—tl34
+ï¼ tl34
 13:01
-—tl35
+ï¼ tl35
 13:09
-—tl36
+ï¼ tl36
 13:14
-—tl37
+ï¼ tl37
 13:15
-—tl38
+ï¼ tl38
 13:18
-—tl39
+ï¼ tl39
 13:20
-—tl40
+ï¼ tl40
 13:24
-—tl41
+ï¼ tl41
 13:27
-—tl42
+ï¼ tl42
 13:28
-—tl43
+ï¼ tl43
 13:29
-—tl44
+ï¼ tl44
 13:30
-—tl45
+ï¼ tl45
 13:31
-—tl46
+ï¼ tl46
 13:36
-—tl47
+ï¼ tl47
 13:45
-—tl48
+ï¼ tl48
 13:48
-—tl49
+ï¼ tl49
 13:52
-—tl50
+ï¼ tl50
 13:54
-—tl51
+ï¼ tl51
 13:56
-—tl52
+ï¼ tl52
 14:10
-—tl53
+ï¼ tl53
 14:16
-—tl54
+ï¼ tl54
 14:23
-—tl55
+ï¼ tl55
 14:45
-—tl56
+ï¼ tl56
 14:47
-—tl57
+ï¼ tl57
 14:48
-—tl58
+ï¼ tl58
 14:50
-—tl59
+ï¼ tl59
 15:03
-—tl60
+ï¼ tl60
 15:10
-—tl61
+ï¼ tl61
 15:11
-—tl62
+ï¼ tl62
 15:15
-—tl63
+ï¼ tl63
 15:21
-—tl64
+ï¼ tl64
 15:22
-—tl65
+ï¼ tl65
 15:26
-—tl66
+ï¼ tl66
 15:30
-—tl67
+ï¼ tl67
 16:02
-—tl68
+ï¼ tl68
 16:37
-—tl69
+ï¼ tl69
 17:26
-—tl70
+ï¼ tl70
 17:31
-—tl71
+ï¼ tl71
 18:16
-—tl72
+ï¼ tl72
 18:17
-—tl73
+ï¼ tl73
 18:24
-—tl74
+ï¼ tl74
 18:36
-—tl75
+ï¼ tl75
 18:38
-—tl76
+ï¼ tl76
 18:59
-—tl77
+ï¼ tl77
 19:02
-—tl78
+ï¼ tl78
 19:04
-—tl79
+ï¼ tl79
 19:05
-—tl80
+ï¼ tl80
 19:06
-—tl81
+ï¼ tl81
 19:11
-—tl82
+ï¼ tl82
 19:12
-—tl83
+ï¼ tl83
 19:21
-—tl84
+ï¼ tl84
 19:22
-—tl85
+ï¼ tl85
 19:25
-—tl86
+ï¼ tl86
 19:27
-—tl87
+ï¼ tl87
 19:28
-—tl88
+ï¼ tl88
 19:33
-—tl89
+ï¼ tl89
 19:34
-—tl90
+ï¼ tl90
 19:35
-—tl91
+ï¼ tl91
 19:42
-—tl92
+ï¼ tl92
 19:44
-—tl93
+ï¼ tl93
 19:45
-—tl94
+ï¼ tl94
 19:47
-—tl95
+ï¼ tl95
 19:49
-—tl96
+ï¼ tl96
 19:52
-—tl97
+ï¼ tl97
 19:53
-—tl98
+ï¼ tl98
 19:58
-—tl99
+ï¼ tl99
 20:03
-—tl100
+ï¼ tl100
 20:08
-—tl101
+ï¼ tl101
 20:13
-—tl102
+ï¼ tl102
 20:16
-—tl103
+ï¼ tl103
 20:18
-—tl104
+ï¼ tl104
 20:23
-—tl105
+ï¼ tl105
 20:32
-—tl106
+ï¼ tl106
 20:41
-—tl107
+ï¼ tl107
 20:44
-—tl108
+ï¼ tl108
 20:47
-—tl109
+ï¼ tl109
 20:50
-—tl110
+ï¼ tl110
 20:55
-—tl111
+ï¼ tl111
 20:59
-—tl112
+ï¼ tl112
 21:01
-—tl113
+ï¼ tl113
 21:06
-—tl114
+ï¼ tl114
 21:11
-—tl115
+ï¼ tl115
 22:00
-—tl116
+ï¼ tl116
 28:05
-—tl117
+ï¼ tl117
 28:07
-—tl118
+ï¼ tl118
 28:09
-—tl119
+ï¼ tl119
 28:12
-—tl120
+ï¼ tl120
 28:15
-—tl121
+ï¼ tl121
 28:16
-—tl122
+ï¼ tl122
 28:17
-—tl123
+ï¼ tl123
 28:19
-—tl124
+ï¼ tl124
 28:20
-—tl125
+ï¼ tl125
 28:24
-—tl126
+ï¼ tl126
 28:25
-—tl127
+ï¼ tl127
 28:28
-—tl128
+ï¼ tl128
 28:30
-—tl129
+ï¼ tl129
 28:31
-—tl130
+ï¼ tl130
 28:34
-—tl131
+ï¼ tl131
 28:35
-—tl132
+ï¼ tl132
 28:36
-—tl133
+ï¼ tl133
 28:37
-—tl134
+ï¼ tl134
 28:38
-—tl135
+ï¼ tl135
 28:39
-—tl136
+ï¼ tl136
 28:40
-—tl137
+ï¼ tl137
 28:41
-—tl138
+ï¼ tl138
 ??:??

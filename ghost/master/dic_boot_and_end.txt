@@ -1,71 +1,71 @@
 
-���N���ƏI��
+＃起動と終了
 
-���N��
-���s�v�ϐ��폜	�inop,�i�s�v�ϐ��폜�{�́j�j
-����b���T�[�t�F�X�߂�	����
-�F�i�o���[�����擾�j�i�O�j\_q[30:02] at:������\_q\n[half]
-�c�c�ςȁA���������B
-�N�����A���Ȃ��Ȃ��Ă��܂��悤�ȁB
+＊起動
+＄不要変数削除	（nop,（不要変数削除本体））
+＄会話時サーフェス戻し	強制
+：（バルーン情報取得）（０）\_q[30:02] at:おうち\_q\n[half]
+……変な、夢を見た。
+誰かが、いなくなってしまうような。
 
-���I��
-���s�v�ϐ��폜	�inop,�i�s�v�ϐ��폜�{�́j�j
-�F�i�O�j\_q[XX:XX] at:������\_q\n[half]
-�ЂƂ₷�݁B
-
-
-��OnSatoriLoad
-���P��Q�u�e�ۈꗗ�v�̏d�����	�L���A�N����
-
-���s�v�ϐ��폜�{��
-���s�v�ϐ��폜	�inop,�ipagination_EraseVar�j�j
-��current	
-
-��OnFirstBoot
-���Z�[�u�f�[�^���Z�b�g	�inop,�i�Z�[�u�f�[�^���Z�b�g�{�́j�j
-���N��
-
-���Z�[�u�f�[�^���Z�b�g�{��
-��nop	�i�ǉ��P��̑S�폜�A���{���o�[�j
-���e�ۑ��U	�inop,�itimes,�i�P��Q�u�e�ۈꗗ�v�̐��j,�i�e�ۑ��U�{�́j�j�j
-�����ǂ��̌�̘b	
+＊終了
+＄不要変数削除	（nop,（不要変数削除本体））
+：（０）\_q[XX:XX] at:おうち\_q\n[half]
+ひとやすみ。
 
 
-���e�ۑ��U�{��
-�iset,current,�i�e�ۈꗗ�j�j�i�P��̒ǉ�,���{���o�[,�icurrent�j�j�iset,���ǁicurrent�j,�j
+＊OnSatoriLoad
+＄単語群「弾丸一覧」の重複回避	有効、起動中
 
-���o���[�����擾
+＊不要変数削除本体
+＄不要変数削除	（nop,（pagination_EraseVar））
+＄current	
+
+＊OnFirstBoot
+＄セーブデータリセット	（nop,（セーブデータリセット本体））
+＞起動
+
+＊セーブデータリセット本体
+＄nop	（追加単語の全削除、リボルバー）
+＄弾丸装填	（nop,（times,（単語群「弾丸一覧」の数）,（弾丸装填本体）））
+＄既読その後の話	
+
+
+＠弾丸装填本体
+（set,current,（弾丸一覧））（単語の追加,リボルバー,（current））（set,既読（current）,）
+
+＠バルーン情報取得
 \0\b[2]\__w[1]\![get,property,OnGetCurrentBalloonInfo0_2,currentghost.balloon.scope(0).lines.initial,currentghost.balloon.scope(0).char_width,currentghost.balloon.scope(0).validwidth.initial]\__w[1]\b[0]\__w[1]\![get,property,OnGetCurrentBalloonInfo0_0,currentghost.balloon.scope(0).lines.initial]
 
-��OnGetCurrentBalloonInfo0_2
-���o���[���ő�s��2	�i�q�O�j
-���o���[����2�̔���	�i�q�Q�j
-���o���[���ő啶����2	�icalc,�i�q�Q�j/�i�q�P�j�j
-�����X�g�󔒒���	�icalc,(�i�o���[����2�̔����j/�i�q�P�j)/2�j
-�����X�g�󔒒���	�itimes,�i���X�g�󔒒����j, �j
+＊OnGetCurrentBalloonInfo0_2
+＄バルーン最大行数2	（Ｒ０）
+＄バルーン幅2の半分	（Ｒ２）
+＄バルーン最大文字数2	（calc,（Ｒ２）/（Ｒ１））
+＄リスト空白調整	（calc,(（バルーン幅2の半分）/（Ｒ１）)/2）
+＄リスト空白調整	（times,（リスト空白調整）, ）
 
-��OnGetCurrentBalloonInfo0_0
-���o���[���ő�s��0	�i�q�O�j
+＊OnGetCurrentBalloonInfo0_0
+＄バルーン最大行数0	（Ｒ０）
 
-��OnBalloonChange
-�i�o���[�����擾�j
+＊OnBalloonChange
+（バルーン情報取得）
 
 
-��OnUpdateComplete
-���X�V�Ȃ�����	�i�q�O�j����none
-�F�i�o���[�����擾�j\_q\s[0][system]\n[half]
-�X�V�������܂����ӁB
+＊OnUpdateComplete
+＞更新なかった	（Ｒ０）＝＝none
+：（バルーン情報取得）\_q\s[0][system]\n[half]
+更新完了しましたφ。
 
-\![*]\q[�X�V�L�^,�X�V�L�^���J��]
-\![*]\q[����,script:\e]\_q
+\![*]\q[更新記録,更新記録を開く]
+\![*]\q[閉じる,script:\e]\_q
 
-���X�V�Ȃ�����
-�F\_q\s[0][system]\n[half]
-�X�V�͂���܂���ł����ӁB\_q
+＊更新なかった
+：\_q\s[0][system]\n[half]
+更新はありませんでしたφ。\_q
 
-��OnUpdateFailure
-�F\_q\s[0][system]\n[half]
-�X�V���s�ӁA�u�i�q�O�j�v�ł��ӁB\_q
+＊OnUpdateFailure
+：\_q\s[0][system]\n[half]
+更新失敗φ、「（Ｒ０）」ですφ。\_q
 
-���X�V�L�^���J��
-�F\![open,browser,https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E5%B0%91%E5%A5%B3A]
+＊更新記録を開く
+：\![open,browser,https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E5%B0%91%E5%A5%B3A]

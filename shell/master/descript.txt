@@ -1,9 +1,9 @@
-charset,Shift_JIS
+charset,UTF-8
 name,master
 id,master
 type,shell
 
-craftmanw,dairi/ミラーイメージ
+craftmanw,dairi/繝溘Λ繝ｼ繧､繝｡繝ｼ繧ｸ
 craftmanurl,https://ci-en.net/creator/6731
 
 seriko.use_self_alpha,1
@@ -21,3 +21,4 @@ menu.foreground.font.color.b,0
 menu.background.font.color.r,255
 menu.background.font.color.g,255
 menu.background.font.color.b,255
+readme.charset,UTF-8
