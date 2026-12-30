@@ -12,3 +12,4 @@ profile
 var
 satori_savedata*
 *.bak
+build
