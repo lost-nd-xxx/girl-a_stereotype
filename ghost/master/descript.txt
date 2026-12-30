@@ -11,5 +11,7 @@ kero.name,ステレオタイプ
 shiori,satori.dll
 icon,megane.ico
 
-homeurl,https://lnx.flop.jp/ukgk/ghost/girl-a_stereotype/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/girl-a_stereotype/main/
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/girl-a_stereotype/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/girl-a_stereotype
 readme.charset,UTF-8

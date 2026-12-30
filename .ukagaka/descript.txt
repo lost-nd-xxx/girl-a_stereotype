@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,少女A_ある一日
+uuid,cYnKzZ0+HEg4Q/3XQlODlQ==
+sakura.name,どこにでもいる少女
+kero.name,ステレオタイプ
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/girl-a_stereotype/main/
+languages,Japanese
+tags,all-ages,original,female,serious,fantasy,japanese-style,self-harm
