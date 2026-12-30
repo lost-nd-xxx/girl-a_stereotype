@@ -10,6 +10,7 @@ file,ghost/master/dic_menu.txt428596d13b0df9bf51ce7d9685067776size=3518date=2
 file,ghost/master/dic_mouse.txt673c49d5999501190ae8ddbaf18d1540size=165date=2012-12-21T00:00:00
 file,ghost/master/dic_pagenation.txtf6a2768703617ca3c1696157629b8a91size=6870date=2012-12-21T00:00:00
 file,ghost/master/dic_randomtalk.txtab9843c351e7c52abae2a10218fdd4b3size=19877date=2012-12-21T00:00:00
+file,ghost/master/dic_resource.txt2675ea86dc83d571b66dbfae213ea7aasize=395date=2012-12-21T00:00:00
 file,ghost/master/megane.ico1f65bdb7ce083d1901c42082d53fed6dsize=8808date=2012-12-21T00:00:00
 file,ghost/master/replace_after.txt95b8274a12e6bef041a72a6b0ee59c9csize=187date=2012-12-21T00:00:00
 file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2012-12-21T00:00:00
