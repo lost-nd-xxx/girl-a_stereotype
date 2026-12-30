@@ -13,3 +13,4 @@ var
 satori_savedata*
 *.bak
 build
+satori_savebackup*
