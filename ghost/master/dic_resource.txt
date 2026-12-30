@@ -1,0 +1,17 @@
+＃リソース・オーナードローメニュー
+
+＠sakura.recommendbuttoncaption
+配布元/連絡先
+＃本体側の「おすすめ」の名称
+
+＊sakura.recommendsites
+配布元
+https://lnx.flop.jp/
+
+＊sakura.recommendsites
+連絡先
+https://lnx.flop.jp/form/postmail.html
+
+＊sakura.recommendsites
+更新履歴
+https://github.com/lost-nd-xxx/girl-a_stereotype/releases
