@@ -4,7 +4,7 @@ file,.ukagaka/icon.pngf55194d64b34603f42f30f6872bd770dsize=41544date=2012-12-
 file,.ukagaka/preview/sakura.png3a9a9b6c172d98d5b05051af6a44b923size=329936date=2012-12-21T00:00:00
 file,delete.txt306bfeb5bc70c5fda075e85e70f1ae84size=72date=2012-12-21T00:00:00
 file,ghost/master/descript.txt291495346594f896bfddf624c65b905dsize=501date=2012-12-21T00:00:00
-file,ghost/master/dic_boot_and_end.txt5b858795d69a733136fc3552b8f82c27size=2548date=2012-12-21T00:00:00
+file,ghost/master/dic_boot_and_end.txt4b4510049f61a47318937d1ad23f26ebsize=2483date=2012-12-21T00:00:00
 file,ghost/master/dic_input.txt98e10fe9af0498817577ef0a6bb04d98size=900date=2012-12-21T00:00:00
 file,ghost/master/dic_menu.txt428596d13b0df9bf51ce7d9685067776size=3518date=2012-12-21T00:00:00
 file,ghost/master/dic_mouse.txt673c49d5999501190ae8ddbaf18d1540size=165date=2012-12-21T00:00:00
