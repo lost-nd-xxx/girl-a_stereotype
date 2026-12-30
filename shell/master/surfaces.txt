@@ -1,0 +1,91 @@
+charset,Shift_JIS
+
+descript
+{
+	version,1
+}
+
+surface0-9,11-13
+{
+	//とりあえずベースを置く
+	element0,base,p_base.png,0,0
+	
+	//右腕当たり判定
+	collisionex0,rightArm,polygon,106,195,82,274,14,336,15,381,75,355,114,305,132,229
+	collisionex1,glasses,ellipse,133,110,172,141
+	collisionex2,glasses,ellipse,184,119,219,151
+	
+	//satolist.palette.expand,0.45
+	//satolist.palette.offset,50,0
+}
+surface10
+{
+	//虚無
+	element0,base,surface10.png,0,0
+}
+surface.append12
+{
+	//頬染
+	element1,overlay,p-emo212.png,0,0
+}
+surface.append13
+{
+	//涙
+	element1,overlay,p-emo213.png,0,0
+}
+
+surface.append0-9,11-13
+{
+	//メガネの下に頬染・涙を入れるための措置
+	element2,overlay,p_megane.png,0,0
+}
+surface.append1
+{
+	//気づき
+	element3,overlay,p-emo201.png,0,0
+}
+surface.append2
+{
+	//うきうき
+	element3,overlay,p-emo202.png,0,0
+}
+surface.append3
+{
+	//困り
+	element3,overlay,p-emo203.png,0,0
+}
+surface.append4
+{
+	//あせあせ
+	element3,overlay,p-emo204.png,0,0
+}
+surface.append5
+{
+	//キラキラ
+	element3,overlay,p-emo205.png,0,0
+}
+surface.append6
+{
+	//どんより
+	element3,overlay,p-emo206.png,0,0
+}
+surface.append7
+{
+	//いらっ
+	element3,overlay,p-emo207.png,0,0
+}
+surface.append8
+{
+	//汗大
+	element3,overlay,p-emo208.png,0,0
+}
+surface.append9
+{
+	//ハート
+	element3,overlay,p-emo209.png,0,0
+}
+surface.append11
+{
+	//ワイワイ
+	element3,overlay,p-emo211.png,0,0
+}

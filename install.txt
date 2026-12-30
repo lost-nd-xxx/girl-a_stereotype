@@ -1,0 +1,5 @@
+charset,Shift_JIS
+type,ghost
+
+name,­—A_‚ ‚éˆê“ú
+directory,girl-a_stereotype

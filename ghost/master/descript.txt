@@ -1,0 +1,14 @@
+charset,Shift_JIS
+type,ghost
+
+name,少女A_ある一日
+craftman,lost_nd_xxx
+craftmanw,ろすえん
+craftmanurl,https://lnx.flop.jp/
+sakura.name,どこにでもいる少女
+kero.name,ステレオタイプ
+
+shiori,satori.dll
+icon,megane.ico
+
+homeurl,https://lnx.flop.jp/ukgk/ghost/girl-a_stereotype/

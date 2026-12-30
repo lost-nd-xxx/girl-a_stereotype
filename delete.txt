@@ -1,0 +1,3 @@
+readme2.txt
+shell\master\thumbnail.png
+ghost\master\satori_license.txt
